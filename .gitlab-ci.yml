@@ -6,4 +6,7 @@ runner-check:
   script:
     - echo "Runner OK"
     - echo "123"
+    - echo "123"
+    - echo "123"
+    - echo "123"
 
