@@ -1,0 +1,9 @@
+stages:
+  - test
+
+runner-check:
+  stage: test
+  script:
+    - echo "Runner OK"
+    - echo "123"
+
